@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "MSP Service Delivery"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2d5b1e7b-d3f3-4577-8e5f-0f570568a815"
+  }
+}
