@@ -1,0 +1,58 @@
+table Dim_Clients
+	lineageTag: 5b06bdd8-d82a-497b-8482-54a6d1a735ee
+
+	column client_id
+		dataType: string
+		lineageTag: 09d0de5a-ec4d-41a0-8dc4-1a27c7c57e6c
+		summarizeBy: none
+		sourceColumn: client_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column client_name
+		dataType: string
+		lineageTag: 571027a0-02d2-4872-9ad2-981d0198dea3
+		summarizeBy: none
+		sourceColumn: client_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column client_industry
+		dataType: string
+		lineageTag: 0cddf433-29b1-437a-80ee-367f0108e8bb
+		summarizeBy: none
+		sourceColumn: client_industry
+
+		annotation SummarizationSetBy = Automatic
+
+	column client_tier
+		dataType: string
+		lineageTag: 055f2d5e-e6a6-4b93-af32-7c7393f3162d
+		summarizeBy: none
+		sourceColumn: client_tier
+
+		annotation SummarizationSetBy = Automatic
+
+	column agreement_type
+		dataType: string
+		lineageTag: 1403e8b1-60dc-4631-b5de-3ff1217fbe2c
+		summarizeBy: none
+		sourceColumn: agreement_type
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Clients = m
+		mode: import
+		source =
+				let
+				    Source = Raw_Tickets_Extract,
+				    #"Removed Other Columns" = Table.SelectColumns(Source,{"client_id", "client_name", "client_industry", "client_tier", "agreement_type"}),
+				    #"Removed Duplicates" = Table.Distinct(#"Removed Other Columns", {"client_id"}),
+				    #"Trimmed Text" = Table.TransformColumns(#"Removed Duplicates",{{"client_id", Text.Trim, type text}, {"client_name", Text.Trim, type text}, {"client_industry", Text.Trim, type text}, {"client_tier", Text.Trim, type text}, {"agreement_type", Text.Trim, type text}})
+				in
+				    #"Trimmed Text"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -5,9 +5,62 @@
       "ordinal": 0,
       "scrollPosition": {
         "x": 0,
-        "y": 0
+        "y": 25.600000381469727
       },
-      "nodes": [],
+      "nodes": [
+        {
+          "location": {
+            "x": 355,
+            "y": 0
+          },
+          "nodeIndex": "Dim_Clients",
+          "nodeLineageTag": "5b06bdd8-d82a-497b-8482-54a6d1a735ee",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 352.81963950623822,
+            "y": 299
+          },
+          "nodeIndex": "Dim_Technicians",
+          "nodeLineageTag": "65d1d37b-1a11-4916-bdb1-3ae922bf4ab7",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 24.068515919265678,
+            "y": 106.59994834027952
+          },
+          "nodeIndex": "Fact_Tickets",
+          "nodeLineageTag": "c8ad4296-a2d3-4639-87d0-5decc6da71e2",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 679,
+            "y": 110.0157211149326
+          },
+          "nodeIndex": "Fact_TimeEntries",
+          "nodeLineageTag": "fa7f7f2a-0f29-4703-9d0c-0538ab52ffba",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 3
+        }
+      ],
       "name": "All tables",
       "zoomValue": 100,
       "pinKeyFieldsToTop": false,
