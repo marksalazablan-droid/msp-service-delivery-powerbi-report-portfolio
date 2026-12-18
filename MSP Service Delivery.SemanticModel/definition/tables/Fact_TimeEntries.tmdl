@@ -40,11 +40,6 @@ table Fact_TimeEntries
 		summarizeBy: none
 		sourceColumn: work_date
 
-		variation Variation
-			isDefault
-			relationship: b91e5af4-ceee-446b-835d-de91da6556f6
-			defaultHierarchy: LocalDateTable_9afd2ea4-5d96-4e82-a0f7-cf3346029456.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date

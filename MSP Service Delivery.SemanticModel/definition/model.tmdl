@@ -11,17 +11,13 @@ annotation __PBI_TimeIntelligenceEnabled = 1
 
 annotation PBI_ProTooling = ["DevMode"]
 
-annotation PBI_QueryOrder = ["Raw_Tickets_Extract","Fact_Tickets","Fact_TimeEntries","Dim_Clients","Dim_Technicians"]
+annotation PBI_QueryOrder = ["Raw_Tickets_Extract","Fact_Tickets","Fact_TimeEntries","Dim_Clients","Dim_Technicians","Dim_Date"]
 
 ref table Fact_Tickets
-ref table DateTableTemplate_5d32d523-075b-4cb9-b18b-44c8ea38d8d0
-ref table LocalDateTable_4b5917cd-5e42-4632-96da-f1ba74532019
-ref table LocalDateTable_a4af7d2e-3e85-4a66-bda4-fedff37eab48
-ref table LocalDateTable_f6cf6505-1be3-4742-99d8-b64c5439d624
 ref table Fact_TimeEntries
-ref table LocalDateTable_9afd2ea4-5d96-4e82-a0f7-cf3346029456
 ref table Dim_Clients
 ref table Dim_Technicians
+ref table Dim_Date
 
 ref cultureInfo en-US
 

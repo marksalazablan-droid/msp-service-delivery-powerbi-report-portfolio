@@ -72,11 +72,6 @@ table Fact_Tickets
 		summarizeBy: none
 		sourceColumn: ticket_created_at
 
-		variation Variation
-			isDefault
-			relationship: 633921a5-970f-497e-8c8e-da0a816de804
-			defaultHierarchy: LocalDateTable_4b5917cd-5e42-4632-96da-f1ba74532019.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	column first_responded_at
@@ -86,11 +81,6 @@ table Fact_Tickets
 		summarizeBy: none
 		sourceColumn: first_responded_at
 
-		variation Variation
-			isDefault
-			relationship: 56719fd8-20a8-466d-abef-0fba7439cb11
-			defaultHierarchy: LocalDateTable_a4af7d2e-3e85-4a66-bda4-fedff37eab48.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	column ticket_closed_at
@@ -99,11 +89,6 @@ table Fact_Tickets
 		lineageTag: 4557ba47-ad8d-49b7-8384-66cca7b835ab
 		summarizeBy: none
 		sourceColumn: ticket_closed_at
-
-		variation Variation
-			isDefault
-			relationship: 8343d75a-ffc6-4915-b33a-508936e99621
-			defaultHierarchy: LocalDateTable_f6cf6505-1be3-4742-99d8-b64c5439d624.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 
