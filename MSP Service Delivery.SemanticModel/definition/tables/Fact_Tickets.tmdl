@@ -1,0 +1,203 @@
+table Fact_Tickets
+	lineageTag: c8ad4296-a2d3-4639-87d0-5decc6da71e2
+
+	column ticket_id
+		dataType: string
+		lineageTag: 697e669f-11be-49f6-883d-e5726cf272dc
+		summarizeBy: none
+		sourceColumn: ticket_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column ticket_summary
+		dataType: string
+		lineageTag: 6cf72fe9-5140-47ca-9b09-f5e183aa96ed
+		summarizeBy: none
+		sourceColumn: ticket_summary
+
+		annotation SummarizationSetBy = Automatic
+
+	column ticket_status
+		dataType: string
+		lineageTag: 2d1584b7-edb5-4ddf-8753-5f315ea371d8
+		summarizeBy: none
+		sourceColumn: ticket_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column ticket_priority
+		dataType: string
+		lineageTag: aaebb784-a222-4668-a801-0503dfcd73bc
+		summarizeBy: none
+		sourceColumn: ticket_priority
+
+		annotation SummarizationSetBy = Automatic
+
+	column ticket_source
+		dataType: string
+		lineageTag: d5304527-df82-4c8f-a25c-6b8ae41e72b1
+		summarizeBy: none
+		sourceColumn: ticket_source
+
+		annotation SummarizationSetBy = Automatic
+
+	column service_board
+		dataType: string
+		lineageTag: 85109db3-e0f9-4c6c-a239-55a18b8969da
+		summarizeBy: none
+		sourceColumn: service_board
+
+		annotation SummarizationSetBy = Automatic
+
+	column ticket_type
+		dataType: string
+		lineageTag: be22668e-c887-4a98-8401-487b7f704a42
+		summarizeBy: none
+		sourceColumn: ticket_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column ticket_subtype
+		dataType: string
+		lineageTag: e3dcbb3b-daf0-4af8-ac1d-6165d97d0658
+		summarizeBy: none
+		sourceColumn: ticket_subtype
+
+		annotation SummarizationSetBy = Automatic
+
+	column ticket_created_at
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: d7f40948-a525-4899-9eb5-41598cc34d28
+		summarizeBy: none
+		sourceColumn: ticket_created_at
+
+		variation Variation
+			isDefault
+			relationship: bee65105-893f-4d5a-8ff6-be16f7b53588
+			defaultHierarchy: LocalDateTable_3c23535c-b6a6-47bd-8289-ebc23784c8f0.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column first_responded_at
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 33b50653-4776-42ce-bf94-8ff45f8ed409
+		summarizeBy: none
+		sourceColumn: first_responded_at
+
+		variation Variation
+			isDefault
+			relationship: 825d8718-2798-4ad1-9781-c81c526ef0d0
+			defaultHierarchy: LocalDateTable_cc7c09b5-3c7a-4aff-bd2c-908ceed58f42.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column ticket_closed_at
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 4557ba47-ad8d-49b7-8384-66cca7b835ab
+		summarizeBy: none
+		sourceColumn: ticket_closed_at
+
+		variation Variation
+			isDefault
+			relationship: fce885d7-4d74-4aec-b9f2-0f2de5f4174b
+			defaultHierarchy: LocalDateTable_84ec6926-7623-4998-a952-7ad9ef420b16.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column ticket_owner_id
+		dataType: string
+		lineageTag: 1fe098ef-b742-41c8-b811-58376bacc3a1
+		summarizeBy: none
+		sourceColumn: ticket_owner_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column client_id
+		dataType: string
+		lineageTag: 93a5f0e7-9cff-4ecd-ad12-648ed66d2a19
+		summarizeBy: none
+		sourceColumn: client_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column sla_response_target_hrs
+		dataType: double
+		lineageTag: d87da21a-ec3b-4f28-b496-432f58934ee3
+		summarizeBy: sum
+		sourceColumn: sla_response_target_hrs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column sla_resolution_target_hrs
+		dataType: int64
+		formatString: 0
+		lineageTag: 28008daf-514b-432d-b9a3-325c53913fe5
+		summarizeBy: sum
+		sourceColumn: sla_resolution_target_hrs
+
+		annotation SummarizationSetBy = Automatic
+
+	column created_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: d3f2d11b-0350-437b-bbd1-4b85ea0288b5
+		summarizeBy: none
+		sourceColumn: created_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column first_responded_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 178fafe5-1fa8-4a0e-9848-e18c39b990c5
+		summarizeBy: none
+		sourceColumn: first_responded_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column closed_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: a7d114fb-85ad-4f3e-b314-dae8b9c99836
+		summarizeBy: none
+		sourceColumn: closed_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Fact_Tickets = m
+		mode: import
+		source =
+				let
+				    Source = Raw_Tickets_Extract,
+				    #"Removed Other Columns" = Table.SelectColumns(Source,{"ticket_id", "ticket_summary", "ticket_status", "ticket_priority", "ticket_source", "service_board", "ticket_type", "ticket_subtype", "ticket_created_at", "first_responded_at", "ticket_closed_at", "ticket_owner_id", "client_id", "sla_response_target_hrs", "sla_resolution_target_hrs"}),
+				    #"Removed Duplicates" = Table.Distinct(#"Removed Other Columns", {"ticket_id"}),
+				    #"Duplicated Column" = Table.DuplicateColumn(#"Removed Duplicates", "ticket_created_at", "ticket_created_at - Copy"),
+				    #"Reordered Columns" = Table.ReorderColumns(#"Duplicated Column",{"ticket_id", "ticket_summary", "ticket_status", "ticket_priority", "ticket_source", "service_board", "ticket_type", "ticket_subtype", "ticket_created_at", "ticket_created_at - Copy", "first_responded_at", "ticket_closed_at", "ticket_owner_id", "client_id", "sla_response_target_hrs", "sla_resolution_target_hrs"}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Reordered Columns",{{"ticket_created_at - Copy", "created_date"}}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Renamed Columns",{{"created_date", type date}}),
+				    #"Duplicated Column1" = Table.DuplicateColumn(#"Changed Type", "ticket_closed_at", "ticket_closed_at - Copy"),
+				    #"Reordered Columns1" = Table.ReorderColumns(#"Duplicated Column1",{"ticket_id", "ticket_summary", "ticket_status", "ticket_priority", "ticket_source", "service_board", "ticket_type", "ticket_subtype", "ticket_created_at", "created_date", "first_responded_at", "ticket_closed_at", "ticket_closed_at - Copy", "ticket_owner_id", "client_id", "sla_response_target_hrs", "sla_resolution_target_hrs"}),
+				    #"Renamed Columns1" = Table.RenameColumns(#"Reordered Columns1",{{"ticket_closed_at - Copy", "closed_date"}}),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Renamed Columns1",{{"closed_date", type date}}),
+				    #"Duplicated Column2" = Table.DuplicateColumn(#"Changed Type1", "first_responded_at", "first_responded_at - Copy"),
+				    #"Reordered Columns2" = Table.ReorderColumns(#"Duplicated Column2",{"ticket_id", "ticket_summary", "ticket_status", "ticket_priority", "ticket_source", "service_board", "ticket_type", "ticket_subtype", "ticket_created_at", "created_date", "first_responded_at", "first_responded_at - Copy", "ticket_closed_at", "closed_date", "ticket_owner_id", "client_id", "sla_response_target_hrs", "sla_resolution_target_hrs"}),
+				    #"Renamed Columns2" = Table.RenameColumns(#"Reordered Columns2",{{"first_responded_at - Copy", "first_responded_date"}}),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Renamed Columns2",{{"first_responded_date", type date}})
+				in
+				    #"Changed Type2"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

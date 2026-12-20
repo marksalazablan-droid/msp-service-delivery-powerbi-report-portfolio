@@ -1,0 +1,77 @@
+table Dim_Technicians
+	lineageTag: 65d1d37b-1a11-4916-bdb1-3ae922bf4ab7
+
+	column tech_id
+		dataType: string
+		lineageTag: 4eb7eb45-82eb-4cd8-ae30-67fd37a09867
+		summarizeBy: none
+		sourceColumn: tech_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column tech_name
+		dataType: string
+		lineageTag: b1e2f9c8-47ef-40bd-b532-8793bd6f22e9
+		summarizeBy: none
+		sourceColumn: tech_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column tech_role
+		dataType: string
+		lineageTag: 6c618918-e1c8-4c4c-9b6c-34ff669f42de
+		summarizeBy: none
+		sourceColumn: tech_role
+
+		annotation SummarizationSetBy = Automatic
+
+	column tech_team
+		dataType: string
+		lineageTag: 546b68e1-a0a6-419d-9c5b-b76fa6b38587
+		summarizeBy: none
+		sourceColumn: tech_team
+
+		annotation SummarizationSetBy = Automatic
+
+	column tech_weekly_capacity_hrs
+		dataType: int64
+		formatString: 0
+		lineageTag: 37fa4727-122c-4055-873b-171cd8c97ac3
+		summarizeBy: sum
+		sourceColumn: tech_weekly_capacity_hrs
+
+		annotation SummarizationSetBy = Automatic
+
+	column tech_hourly_cost
+		dataType: int64
+		formatString: 0
+		lineageTag: ac04c9ef-a5ac-48fe-b455-3024f091b987
+		summarizeBy: sum
+		sourceColumn: tech_hourly_cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column tech_billable_rate
+		dataType: int64
+		formatString: 0
+		lineageTag: 8c67bd65-c0aa-4d78-856f-a8ce90cf356c
+		summarizeBy: sum
+		sourceColumn: tech_billable_rate
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Technicians = m
+		mode: import
+		source =
+				let
+				    Source = Raw_Tickets_Extract,
+				    #"Removed Other Columns" = Table.SelectColumns(Source,{"tech_id", "tech_name", "tech_role", "tech_team", "tech_weekly_capacity_hrs", "tech_hourly_cost", "tech_billable_rate"}),
+				    #"Removed Duplicates" = Table.Distinct(#"Removed Other Columns", {"tech_id"}),
+				    #"Trimmed Text" = Table.TransformColumns(#"Removed Duplicates",{{"tech_id", Text.Trim, type text}, {"tech_name", Text.Trim, type text}, {"tech_role", Text.Trim, type text}, {"tech_team", Text.Trim, type text}})
+				in
+				    #"Trimmed Text"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

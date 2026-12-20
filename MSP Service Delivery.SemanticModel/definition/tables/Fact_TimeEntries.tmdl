@@ -1,0 +1,88 @@
+table Fact_TimeEntries
+	lineageTag: fa7f7f2a-0f29-4703-9d0c-0538ab52ffba
+
+	column time_entry_id
+		dataType: string
+		lineageTag: 6b8f919f-58b7-4ddf-b272-f0de767ffa01
+		summarizeBy: none
+		sourceColumn: time_entry_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column ticket_id
+		dataType: string
+		lineageTag: f033ecb3-b409-47d2-92da-62015ef7e23c
+		summarizeBy: none
+		sourceColumn: ticket_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column client_id
+		dataType: string
+		lineageTag: c162d38f-8309-488e-853d-57ec72006e77
+		summarizeBy: none
+		sourceColumn: client_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column tech_id
+		dataType: string
+		lineageTag: 8ae7660c-c639-4050-b9fa-5d8bed53a9b5
+		summarizeBy: none
+		sourceColumn: tech_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column work_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: b0c198f2-6074-42ad-9794-4dcf5ac5408a
+		summarizeBy: none
+		sourceColumn: work_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column work_type
+		dataType: string
+		lineageTag: 20a2af69-b3b1-4738-ac12-d3547710ca1f
+		summarizeBy: none
+		sourceColumn: work_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column hours_logged
+		dataType: double
+		lineageTag: 7b6cb351-0922-4c91-b5de-8c0a151420d4
+		summarizeBy: sum
+		sourceColumn: hours_logged
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column billing_status
+		dataType: string
+		lineageTag: 5508fb6b-1c92-439c-a721-02bf506e005d
+		summarizeBy: none
+		sourceColumn: billing_status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Fact_TimeEntries = m
+		mode: import
+		source =
+				let
+				    Source = Raw_Tickets_Extract,
+				    #"Removed Duplicates" = Table.Distinct(Source, {"time_entry_id"}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Removed Duplicates",{"ticket_summary", "ticket_status", "ticket_priority", "ticket_source", "service_board", "ticket_type", "ticket_subtype", "ticket_created_at", "first_responded_at", "ticket_closed_at", "ticket_owner_id", "client_name", "client_industry", "client_tier", "agreement_type", "sla_response_target_hrs", "sla_resolution_target_hrs"}),
+				    #"Replaced Value" = Table.ReplaceValue(#"Removed Columns","Covered / Non-Billable","Non-Billable",Replacer.ReplaceText,{"billing_status"}),
+				    #"Removed Columns1" = Table.RemoveColumns(#"Replaced Value",{"tech_name", "tech_role", "tech_team", "tech_weekly_capacity_hrs", "tech_hourly_cost", "tech_billable_rate"})
+				in
+				    #"Removed Columns1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
