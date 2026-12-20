@@ -4611,21 +4611,27 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "DAX_table": {
+			    "DAX_measure": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "DAX Table"
+			          "ConceptualEntity": "DAX Measure"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "DAX table": {
+			          "DAX measure": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "dax tabletop": {
+			          "measure": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dax degree": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -4635,7 +4641,67 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "dax bench": {
+			          "dax quantity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dax quota": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dax extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "quota": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "dax amount": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -4645,7 +4711,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "dax board": {
+			          "dax portion": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -4655,81 +4721,21 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "dax counter": {
+			          "dax ration": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "dax stand": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "dax slab": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "dax desk": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "dax stall": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "dax table top": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "dax spreadsheet": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.475
 			          }
 			        }
 			      ]
 			    },
-			    "DAX_table.total_created_tickets": {
+			    "DAX_measure.total_created_tickets": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "DAX Table",
+			          "ConceptualEntity": "DAX Measure",
 			          "ConceptualProperty": "Total Created Tickets"
 			        }
 			      },
@@ -4852,10 +4858,10 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "DAX_table.total_closed_tickets": {
+			    "DAX_measure.total_closed_tickets": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "DAX Table",
+			          "ConceptualEntity": "DAX Measure",
 			          "ConceptualProperty": "Total Closed Tickets"
 			        }
 			      },
@@ -6363,28 +6369,84 @@ cultureInfo en-US
 			      ],
 			      "SemanticType": "Time"
 			    },
-			    "DAX_table.ticket_backlog": {
+			    "DAX_measure.ticket_kill_rate": {
 			      "Definition": {
 			        "Binding": {
-			          "ConceptualEntity": "DAX Table",
-			          "ConceptualProperty": "Ticket Backlog"
+			          "ConceptualEntity": "DAX Measure",
+			          "ConceptualProperty": "Ticket Kill Rate"
 			        }
 			      },
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "ticket backlog": {
+			          "ticket kill rate": {
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "backlog": {
+			          "rate": {
 			            "State": "Generated",
 			            "Weight": 0.97
 			          }
 			        },
 			        {
-			          "ticket accumulation": {
+			          "kill rate": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "ticket kill degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "ticket kill frequency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "ticket kill percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "ticket kill ratio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "ticket kill quotient": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "kill degree": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -6394,7 +6456,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "ticket logjam": {
+			          "kill frequency": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -6404,7 +6466,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "ticket buildup": {
+			          "kill percentage": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
@@ -6414,77 +6476,27 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "accumulation": {
+			          "kill ratio": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.491
+			            "Weight": 0.5
 			          }
 			        },
 			        {
-			          "logjam": {
+			          "kill quotient": {
 			            "Type": "Noun",
 			            "State": "Suggested",
 			            "Source": {
 			              "Agent": "Thesaurus"
 			            },
-			            "Weight": 0.491
+			            "Weight": 0.5
 			          }
 			        },
 			        {
-			          "buildup": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.491
-			          }
-			        },
-			        {
-			          "ticket excess": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "ticket surfeit": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "ticket bottleneck": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "excess": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.476
-			          }
-			        },
-			        {
-			          "Net Backlog": {
+			          "Kill Rate %": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -6497,6 +6509,39 @@ cultureInfo en-US
 			    }
 			  },
 			  "Relationships": {
+			    "fact_ticket_ticket_closed_at_has_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.ticket_closed_at": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_closed_at"
+			          }
+			        },
+			        "fact_ticket.ticket_closed_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_closed_at.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.ticket_closed_at"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.ticket_closed_at.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ticket_closed_at_have_ticket_closed_at_date_hierarchy"
+			        }
+			      ]
+			    },
 			    "fact_ticket_first_responded_at_date_hierarchy_has_fact_ticket_first_responded_at_day": {
 			      "Binding": {
 			        "ConceptualEntity": "Fact_Tickets"
@@ -7122,7 +7167,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "fact_ticket_has_DAX_table_ticket_backlog": {
+			    "fact_ticket_has_DAX_measure_ticket_kill_rate": {
 			      "Binding": {
 			        "ConceptualEntity": "Fact_Tickets"
 			      },
@@ -7133,9 +7178,9 @@ cultureInfo en-US
 			            "Entity": "fact_ticket"
 			          }
 			        },
-			        "DAX_table.ticket_backlog": {
+			        "DAX_measure.ticket_kill_rate": {
 			          "Target": {
-			            "Entity": "DAX_table.ticket_backlog"
+			            "Entity": "DAX_measure.ticket_kill_rate"
 			          }
 			        }
 			      },
@@ -7146,12 +7191,12 @@ cultureInfo en-US
 			              "Role": "fact_ticket"
 			            },
 			            "Object": {
-			              "Role": "DAX_table.ticket_backlog"
+			              "Role": "DAX_measure.ticket_kill_rate"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "fact_tickets_have_ticket_backlog"
+			          "ID": "fact_tickets_have_ticket_kill_rate"
 			        }
 			      ]
 			    },
@@ -7254,7 +7299,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "fact_ticket_has_DAX_table_total_closed_tickets": {
+			    "fact_ticket_has_DAX_measure_total_closed_tickets": {
 			      "Binding": {
 			        "ConceptualEntity": "Fact_Tickets"
 			      },
@@ -7265,9 +7310,9 @@ cultureInfo en-US
 			            "Entity": "fact_ticket"
 			          }
 			        },
-			        "DAX_table.total_closed_tickets": {
+			        "DAX_measure.total_closed_tickets": {
 			          "Target": {
-			            "Entity": "DAX_table.total_closed_tickets"
+			            "Entity": "DAX_measure.total_closed_tickets"
 			          }
 			        }
 			      },
@@ -7278,7 +7323,7 @@ cultureInfo en-US
 			              "Role": "fact_ticket"
 			            },
 			            "Object": {
-			              "Role": "DAX_table.total_closed_tickets"
+			              "Role": "DAX_measure.total_closed_tickets"
 			            }
 			          },
 			          "State": "Generated",
@@ -7287,7 +7332,7 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "fact_ticket_has_DAX_table_total_created_tickets": {
+			    "fact_ticket_has_DAX_measure_total_created_tickets": {
 			      "Binding": {
 			        "ConceptualEntity": "Fact_Tickets"
 			      },
@@ -7298,9 +7343,9 @@ cultureInfo en-US
 			            "Entity": "fact_ticket"
 			          }
 			        },
-			        "DAX_table.total_created_tickets": {
+			        "DAX_measure.total_created_tickets": {
 			          "Target": {
-			            "Entity": "DAX_table.total_created_tickets"
+			            "Entity": "DAX_measure.total_created_tickets"
 			          }
 			        }
 			      },
@@ -7311,7 +7356,7 @@ cultureInfo en-US
 			              "Role": "fact_ticket"
 			            },
 			            "Object": {
-			              "Role": "DAX_table.total_created_tickets"
+			              "Role": "DAX_measure.total_created_tickets"
 			            }
 			          },
 			          "State": "Generated",
@@ -8931,39 +8976,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.9,
 			          "ID": "fact_tickets_are_created_on_ticket_created_at"
-			        }
-			      ]
-			    },
-			    "fact_ticket_ticket_closed_at_has_date_hierarchy": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.ticket_closed_at": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_closed_at"
-			          }
-			        },
-			        "fact_ticket.ticket_closed_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_closed_at.date_hierarchy"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.ticket_closed_at"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.ticket_closed_at.date_hierarchy"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ticket_closed_at_have_ticket_closed_at_date_hierarchy"
 			        }
 			      ]
 			    },

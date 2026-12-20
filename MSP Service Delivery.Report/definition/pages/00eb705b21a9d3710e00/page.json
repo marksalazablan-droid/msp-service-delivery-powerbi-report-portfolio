@@ -5,5 +5,21 @@
   "displayOption": "FitToPage",
   "height": 1080,
   "width": 1920,
-  "visualInteractions": []
+  "pageBinding": {
+    "name": "69a13a94980b3325c370",
+    "type": "Default",
+    "parameters": []
+  },
+  "visualInteractions": [
+    {
+      "source": "904a558189d2983d1a01",
+      "target": "266557276ea16db045cc",
+      "type": "NoFilter"
+    },
+    {
+      "source": "266557276ea16db045cc",
+      "target": "904a558189d2983d1a01",
+      "type": "NoFilter"
+    }
+  ]
 }

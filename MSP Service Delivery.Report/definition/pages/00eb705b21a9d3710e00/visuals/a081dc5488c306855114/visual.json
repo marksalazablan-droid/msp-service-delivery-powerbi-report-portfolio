@@ -20,7 +20,7 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DAX Table"
+                      "Entity": "DAX Measure"
                     }
                   },
                   "Property": "Total Created Tickets"

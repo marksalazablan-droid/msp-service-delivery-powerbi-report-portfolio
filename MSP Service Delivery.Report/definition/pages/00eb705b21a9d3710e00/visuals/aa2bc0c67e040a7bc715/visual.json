@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "aa2bc0c67e040a7bc715",
   "position": {
-    "x": 471.65605970422604,
+    "x": 475.01452655168032,
     "y": 149.27962318575157,
     "z": 6,
     "height": 206.29092074538713,
@@ -20,7 +20,7 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "DAX Table"
+                      "Entity": "DAX Measure"
                     }
                   },
                   "Property": "Total Closed Tickets"
