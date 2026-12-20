@@ -14,21 +14,36 @@ relationship 7f78cace-f10e-baf6-4974-964a2a8dac5e
 	fromColumn: Fact_TimeEntries.client_id
 	toColumn: Dim_Clients.client_id
 
-relationship 52ffcf96-1a64-1d90-9918-d0b34a5b544b
-	isActive: false
-	fromColumn: Fact_Tickets.first_responded_at
-	toColumn: Dim_Date.Date
-
-relationship 6a989ac4-3a20-8d2e-879f-636058926d6c
-	isActive: false
-	fromColumn: Fact_Tickets.ticket_closed_at
-	toColumn: Dim_Date.Date
-
-relationship ee192c71-09d5-9cb1-e8a8-4453df0d76e9
-	fromColumn: Fact_Tickets.ticket_created_at
-	toColumn: Dim_Date.Date
-
 relationship 3c5748bc-7274-d024-0a95-aafc0080838d
 	fromColumn: Fact_TimeEntries.work_date
+	toColumn: Dim_Date.Date
+
+relationship bee65105-893f-4d5a-8ff6-be16f7b53588
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Fact_Tickets.ticket_created_at
+	toColumn: LocalDateTable_3c23535c-b6a6-47bd-8289-ebc23784c8f0.Date
+
+relationship 30f5ee66-7e5b-3c21-199d-aa2392898ba8
+	fromColumn: Fact_Tickets.created_date
+	toColumn: Dim_Date.Date
+
+relationship fce885d7-4d74-4aec-b9f2-0f2de5f4174b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Fact_Tickets.ticket_closed_at
+	toColumn: LocalDateTable_84ec6926-7623-4998-a952-7ad9ef420b16.Date
+
+relationship 0071ba79-b3bd-9248-45d7-28c97406d9cc
+	isActive: false
+	fromColumn: Fact_Tickets.closed_date
+	toColumn: Dim_Date.Date
+
+relationship 825d8718-2798-4ad1-9781-c81c526ef0d0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Fact_Tickets.first_responded_at
+	toColumn: LocalDateTable_cc7c09b5-3c7a-4aff-bd2c-908ceed58f42.Date
+
+relationship 619efcd5-8d6e-ebf7-8934-f7bdf981600d
+	isActive: false
+	fromColumn: Fact_Tickets.first_responded_date
 	toColumn: Dim_Date.Date
 

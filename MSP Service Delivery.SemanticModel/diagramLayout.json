@@ -5,13 +5,13 @@
       "ordinal": 0,
       "scrollPosition": {
         "x": 0,
-        "y": 0
+        "y": 28.701936149691591
       },
       "nodes": [
         {
           "location": {
             "x": 400.96794392976466,
-            "y": 14.575201733827836
+            "y": 19.129952275649142
           },
           "nodeIndex": "Dim_Clients",
           "nodeLineageTag": "5b06bdd8-d82a-497b-8482-54a6d1a735ee",
@@ -24,7 +24,7 @@
         {
           "location": {
             "x": 717.19968285193386,
-            "y": 1.1211693641406022
+            "y": 5.6759199059619085
           },
           "nodeIndex": "Dim_Technicians",
           "nodeLineageTag": "65d1d37b-1a11-4916-bdb1-3ae922bf4ab7",
@@ -37,7 +37,7 @@
         {
           "location": {
             "x": 73.997178033279738,
-            "y": 447.43543503902259
+            "y": 451.9901855808439
           },
           "nodeIndex": "Fact_Tickets",
           "nodeLineageTag": "c8ad4296-a2d3-4639-87d0-5decc6da71e2",
@@ -50,7 +50,7 @@
         {
           "location": {
             "x": 717.11975838078047,
-            "y": 448.60886908539447
+            "y": 453.16361962721578
           },
           "nodeIndex": "Fact_TimeEntries",
           "nodeLineageTag": "fa7f7f2a-0f29-4703-9d0c-0538ab52ffba",
@@ -63,7 +63,7 @@
         {
           "location": {
             "x": 80.044992918044613,
-            "y": 5.6058468207030145
+            "y": 10.160597362524321
           },
           "nodeIndex": "Dim_Date",
           "nodeLineageTag": "d2c29b86-3c99-49d9-8d5d-6ec9b2592a68",
@@ -72,6 +72,19 @@
             "width": 234
           },
           "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 927.20250481865412,
+            "y": 323.6358231626142
+          },
+          "nodeIndex": "DAX Table",
+          "nodeLineageTag": "b39727d3-7f08-4973-bef4-395f828502a9",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
         }
       ],
       "name": "All tables",
