@@ -12,3 +12,41 @@ expression Raw_Tickets_Extract =
 
 	annotation PBI_ResultType = Table
 
+expression fnBusinessMins = ```
+		(StartDT as nullable datetime, EndDT as nullable datetime) as nullable number =>
+		let
+		    Result =
+		        if StartDT = null or EndDT = null or EndDT < StartDT then
+		            null
+		        else
+		            let
+		                StartDate = Date.From(StartDT), 
+		                EndDate   = Date.From(EndDT),
+		                Weekdays  = List.Select(
+		                    List.Dates(StartDate, Duration.Days(EndDate - StartDate) + 1, #duration(1, 0, 0, 0)),
+		                    each Date.DayOfWeek(_, Day.Monday) < 5
+		                ), 
+		                TotalMinutes = List.Accumulate(
+		                    Weekdays,
+		                    0,
+		                    (state, d) =>
+		                        let
+		                            dayStart     = DateTime.From(d) + #duration(0, 8, 0, 0),
+		                            dayEnd       = DateTime.From(d) + #duration(0, 17, 0, 0),
+		                            overlapStart = if StartDT > dayStart then StartDT else dayStart,
+		                            overlapEnd   = if EndDT < dayEnd then EndDT else dayEnd,
+		                            minutes      = if overlapEnd > overlapStart then Duration.TotalMinutes(overlapEnd - overlapStart) else 0
+		                        in
+		                            state + minutes
+		                )
+		            in
+		                Number.Round(TotalMinutes, 2)
+		in
+		    Result
+		```
+	lineageTag: d0cfa4c6-22e6-4e05-bc8f-957a7a864893
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Function
+
