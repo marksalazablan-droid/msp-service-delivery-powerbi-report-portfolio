@@ -4847,7 +4847,27 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Created Tickets": {
+			          "Opened Tickets": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Opened by Type": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Opened": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -4974,6 +4994,16 @@ cultureInfo en-US
 			        },
 			        {
 			          "Closed Tickets": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Closed": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -6506,418 +6536,631 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "DAX_measure.open_tickets_count": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DAX Measure",
+			          "ConceptualProperty": "Open Tickets Count"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "open tickets count": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tickets count": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "open ticket amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "ticket amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "Open Backlog": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fact_ticket.priority_sort": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Tickets",
+			          "ConceptualProperty": "Priority Sort"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "priority sort": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "priority category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "priority genus": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "priority species": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "priority variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "priority nature": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "priority kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "priority class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "priority type": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "priority ilk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "priority order": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "dim_date.day_of_week": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Date",
+			          "ConceptualProperty": "Day of Week"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "day of week": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_ticket.response_business_min": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Tickets",
+			          "ConceptualProperty": "response_business_mins"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "response business min": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "response_business_mins": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "business min": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "response business minimum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "business minimum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "response biz min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "response industry min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "response commerce min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "response corporation min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "response employer min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "response enterprise min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "response establishment min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "biz min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "fact_ticket.closed_business_min": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Tickets",
+			          "ConceptualProperty": "closed_business_mins"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "closed business min": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "closed_business_mins": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "business min": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "closed business minimum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "business minimum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "closed biz min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "closed industry min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "closed commerce min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "closed corporation min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "closed employer min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "closed enterprise min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "closed establishment min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "biz min": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "fact_ticket.met_resolution_SLA": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Tickets",
+			          "ConceptualProperty": "Met Resolution SLA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "met resolution SLA": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SLA": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "resolution SLA": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "fact_ticket.met_response_SLA": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_Tickets",
+			          "ConceptualProperty": "Met Response SLA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "met response SLA": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SLA": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "response SLA": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "DAX_measure.avg_response_hrs": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DAX Measure",
+			          "ConceptualProperty": "Avg Response Hrs"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "avg response hrs": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "average response hrs": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "DAX_measure.avg_resolution_hrs": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DAX Measure",
+			          "ConceptualProperty": "Avg Resolution Hrs"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "avg resolution hrs": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "average resolution hrs": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "DAX_measure.response_SLA_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DAX Measure",
+			          "ConceptualProperty": "Response SLA %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "response SLA %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "response sla percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "response sla pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "DAX_measure.resolution_SLA_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DAX Measure",
+			          "ConceptualProperty": "Resolution SLA %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "resolution SLA %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "resolution sla percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "resolution sla pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
-			    "fact_ticket_ticket_closed_at_has_date_hierarchy": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.ticket_closed_at": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_closed_at"
-			          }
-			        },
-			        "fact_ticket.ticket_closed_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_closed_at.date_hierarchy"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.ticket_closed_at"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.ticket_closed_at.date_hierarchy"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ticket_closed_at_have_ticket_closed_at_date_hierarchy"
-			        }
-			      ]
-			    },
-			    "fact_ticket_first_responded_at_date_hierarchy_has_fact_ticket_first_responded_at_day": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.first_responded_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.first_responded_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ticket.first_responded_at.day": {
-			          "Target": {
-			            "Entity": "fact_ticket.first_responded_at.day"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.first_responded_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.first_responded_at.day"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "first_responded_at_date_hierarchy_have_first_responded_at_day"
-			        }
-			      ]
-			    },
-			    "fact_ticket_first_responded_at_date_hierarchy_has_fact_ticket_first_responded_at_month": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.first_responded_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.first_responded_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ticket.first_responded_at.month": {
-			          "Target": {
-			            "Entity": "fact_ticket.first_responded_at.month"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.first_responded_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.first_responded_at.month"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "first_responded_at_date_hierarchy_have_first_responded_at_month"
-			        }
-			      ]
-			    },
-			    "fact_ticket_first_responded_at_date_hierarchy_has_fact_ticket_first_responded_at_quarter": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.first_responded_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.first_responded_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ticket.first_responded_at.quarter": {
-			          "Target": {
-			            "Entity": "fact_ticket.first_responded_at.quarter"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.first_responded_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.first_responded_at.quarter"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "first_responded_at_date_hierarchy_have_first_responded_at_quarter"
-			        }
-			      ]
-			    },
-			    "fact_ticket_first_responded_at_date_hierarchy_has_fact_ticket_first_responded_at_year": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.first_responded_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.first_responded_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ticket.first_responded_at.year": {
-			          "Target": {
-			            "Entity": "fact_ticket.first_responded_at.year"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.first_responded_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.first_responded_at.year"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "first_responded_at_date_hierarchy_have_first_responded_at_year"
-			        }
-			      ]
-			    },
-			    "fact_ticket_first_responded_at_has_date_hierarchy": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.first_responded_at": {
-			          "Target": {
-			            "Entity": "fact_ticket.first_responded_at"
-			          }
-			        },
-			        "fact_ticket.first_responded_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.first_responded_at.date_hierarchy"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.first_responded_at"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.first_responded_at.date_hierarchy"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "first_responded_at_have_first_responded_at_date_hierarchy"
-			        }
-			      ]
-			    },
-			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_day": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.ticket_created_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ticket.ticket_created_at.day": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.day"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.ticket_created_at.day"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_day"
-			        }
-			      ]
-			    },
-			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_month": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.ticket_created_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ticket.ticket_created_at.month": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.month"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.ticket_created_at.month"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_month"
-			        }
-			      ]
-			    },
-			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_quarter": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.ticket_created_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ticket.ticket_created_at.quarter": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.quarter"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.ticket_created_at.quarter"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_quarter"
-			        }
-			      ]
-			    },
-			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_year": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.ticket_created_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ticket.ticket_created_at.year": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.year"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.ticket_created_at.year"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_year"
-			        }
-			      ]
-			    },
-			    "fact_ticket_ticket_created_at_has_date_hierarchy": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.ticket_created_at": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at"
-			          }
-			        },
-			        "fact_ticket.ticket_created_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.ticket_created_at"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ticket_created_at_have_ticket_created_at_date_hierarchy"
-			        }
-			      ]
-			    },
-			    "fact_time_entries_has_dim_date": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_TimeEntries"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_time_entries": {
-			          "Target": {
-			            "Entity": "fact_time_entries"
-			          }
-			        },
-			        "dim_date": {
-			          "Target": {
-			            "Entity": "dim_date"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_time_entries"
-			            },
-			            "Object": {
-			              "Role": "dim_date"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_time_entrieses_have_dim_dates"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_date"
-			            },
-			            "Object": {
-			              "Role": "fact_time_entries"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_dates_have_fact_time_entrieses"
-			        }
-			      ]
-			    },
 			    "fact_time_entries_has_dim_client": {
 			      "Binding": {
 			        "ConceptualEntity": "Fact_TimeEntries"
@@ -7167,6 +7410,395 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
+			    "fact_ticket_has_DAX_measure_resolution_SLA_": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket": {
+			          "Target": {
+			            "Entity": "fact_ticket"
+			          }
+			        },
+			        "DAX_measure.resolution_SLA_": {
+			          "Target": {
+			            "Entity": "DAX_measure.resolution_SLA_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.resolution_SLA_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_tickets_have_resolution_SLA_"
+			        }
+			      ]
+			    },
+			    "fact_ticket_has_DAX_measure_response_SLA_": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket": {
+			          "Target": {
+			            "Entity": "fact_ticket"
+			          }
+			        },
+			        "DAX_measure.response_SLA_": {
+			          "Target": {
+			            "Entity": "DAX_measure.response_SLA_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.response_SLA_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_tickets_have_response_SLA_"
+			        }
+			      ]
+			    },
+			    "fact_ticket_has_DAX_measure_avg_resolution_hrs": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket": {
+			          "Target": {
+			            "Entity": "fact_ticket"
+			          }
+			        },
+			        "DAX_measure.avg_resolution_hrs": {
+			          "Target": {
+			            "Entity": "DAX_measure.avg_resolution_hrs"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.avg_resolution_hrs"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_tickets_have_avg_resolution_hrs"
+			        }
+			      ]
+			    },
+			    "fact_ticket_has_DAX_measure_avg_response_hrs": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket": {
+			          "Target": {
+			            "Entity": "fact_ticket"
+			          }
+			        },
+			        "DAX_measure.avg_response_hrs": {
+			          "Target": {
+			            "Entity": "DAX_measure.avg_response_hrs"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.avg_response_hrs"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_tickets_have_avg_response_hrs"
+			        }
+			      ]
+			    },
+			    "fact_ticket_has_met_response_SLA": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket": {
+			          "Target": {
+			            "Entity": "fact_ticket"
+			          }
+			        },
+			        "fact_ticket.met_response_SLA": {
+			          "Target": {
+			            "Entity": "fact_ticket.met_response_SLA"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.met_response_SLA"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_tickets_have_met_response_SLA"
+			        },
+			        {
+			          "DynamicAdjective": {
+			            "Subject": {
+			              "Role": "fact_ticket"
+			            },
+			            "Adjective": {
+			              "Role": "fact_ticket.met_response_SLA"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "met_response_SLA_describe_fact_tickets"
+			        }
+			      ]
+			    },
+			    "fact_ticket_has_met_resolution_SLA": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket": {
+			          "Target": {
+			            "Entity": "fact_ticket"
+			          }
+			        },
+			        "fact_ticket.met_resolution_SLA": {
+			          "Target": {
+			            "Entity": "fact_ticket.met_resolution_SLA"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.met_resolution_SLA"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_tickets_have_met_resolution_SLA"
+			        },
+			        {
+			          "DynamicAdjective": {
+			            "Subject": {
+			              "Role": "fact_ticket"
+			            },
+			            "Adjective": {
+			              "Role": "fact_ticket.met_resolution_SLA"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "met_resolution_SLA_describe_fact_tickets"
+			        }
+			      ]
+			    },
+			    "fact_ticket_has_closed_business_min": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket": {
+			          "Target": {
+			            "Entity": "fact_ticket"
+			          }
+			        },
+			        "fact_ticket.closed_business_min": {
+			          "Target": {
+			            "Entity": "fact_ticket.closed_business_min"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.closed_business_min"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_tickets_have_closed_business_mins"
+			        }
+			      ]
+			    },
+			    "fact_ticket_has_response_business_min": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket": {
+			          "Target": {
+			            "Entity": "fact_ticket"
+			          }
+			        },
+			        "fact_ticket.response_business_min": {
+			          "Target": {
+			            "Entity": "fact_ticket.response_business_min"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.response_business_min"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_tickets_have_response_business_mins"
+			        }
+			      ]
+			    },
+			    "dim_date_has_day_of_week": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_date": {
+			          "Target": {
+			            "Entity": "dim_date"
+			          }
+			        },
+			        "dim_date.day_of_week": {
+			          "Target": {
+			            "Entity": "dim_date.day_of_week"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_date"
+			            },
+			            "Object": {
+			              "Role": "dim_date.day_of_week"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_dates_have_day_of_week"
+			        }
+			      ]
+			    },
+			    "fact_ticket_has_priority_sort": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket": {
+			          "Target": {
+			            "Entity": "fact_ticket"
+			          }
+			        },
+			        "fact_ticket.priority_sort": {
+			          "Target": {
+			            "Entity": "fact_ticket.priority_sort"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.priority_sort"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_tickets_have_priority_sorts"
+			        }
+			      ]
+			    },
+			    "fact_ticket_has_DAX_measure_open_tickets_count": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket": {
+			          "Target": {
+			            "Entity": "fact_ticket"
+			          }
+			        },
+			        "DAX_measure.open_tickets_count": {
+			          "Target": {
+			            "Entity": "DAX_measure.open_tickets_count"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.open_tickets_count"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_tickets_have_open_tickets_count"
+			        }
+			      ]
+			    },
 			    "fact_ticket_has_DAX_measure_ticket_kill_rate": {
 			      "Binding": {
 			        "ConceptualEntity": "Fact_Tickets"
@@ -7329,6 +7961,26 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "fact_tickets_have_total_closed_tickets"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "fact_ticket"
+			            },
+			            "Adjectives": [
+			              {
+			                "Closed": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "DAX_measure.total_closed_tickets"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "total_closed_tickets_indicates_how_Closed_fact_tickets_are"
 			        }
 			      ]
 			    },
@@ -7362,6 +8014,26 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "fact_tickets_have_total_created_tickets"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "fact_ticket"
+			            },
+			            "Adjectives": [
+			              {
+			                "Opened": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "DAX_measure.total_created_tickets"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "total_created_tickets_indicates_how_Opened_fact_tickets_are"
 			        }
 			      ]
 			    },
@@ -8976,6 +9648,415 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.9,
 			          "ID": "fact_tickets_are_created_on_ticket_created_at"
+			        }
+			      ]
+			    },
+			    "fact_time_entries_has_dim_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_TimeEntries"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_time_entries": {
+			          "Target": {
+			            "Entity": "fact_time_entries"
+			          }
+			        },
+			        "dim_date": {
+			          "Target": {
+			            "Entity": "dim_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_time_entries"
+			            },
+			            "Object": {
+			              "Role": "dim_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_time_entrieses_have_dim_dates"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_date"
+			            },
+			            "Object": {
+			              "Role": "fact_time_entries"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_dates_have_fact_time_entrieses"
+			        }
+			      ]
+			    },
+			    "fact_ticket_ticket_created_at_has_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.ticket_created_at": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at"
+			          }
+			        },
+			        "fact_ticket.ticket_created_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.ticket_created_at"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ticket_created_at_have_ticket_created_at_date_hierarchy"
+			        }
+			      ]
+			    },
+			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_year": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.ticket_created_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ticket.ticket_created_at.year": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.ticket_created_at.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_year"
+			        }
+			      ]
+			    },
+			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_quarter": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.ticket_created_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ticket.ticket_created_at.quarter": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.quarter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.ticket_created_at.quarter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_quarter"
+			        }
+			      ]
+			    },
+			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_month": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.ticket_created_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ticket.ticket_created_at.month": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.ticket_created_at.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_month"
+			        }
+			      ]
+			    },
+			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_day": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.ticket_created_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ticket.ticket_created_at.day": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.ticket_created_at.day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_day"
+			        }
+			      ]
+			    },
+			    "fact_ticket_first_responded_at_has_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.first_responded_at": {
+			          "Target": {
+			            "Entity": "fact_ticket.first_responded_at"
+			          }
+			        },
+			        "fact_ticket.first_responded_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.first_responded_at.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.first_responded_at"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.first_responded_at.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "first_responded_at_have_first_responded_at_date_hierarchy"
+			        }
+			      ]
+			    },
+			    "fact_ticket_first_responded_at_date_hierarchy_has_fact_ticket_first_responded_at_year": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.first_responded_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.first_responded_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ticket.first_responded_at.year": {
+			          "Target": {
+			            "Entity": "fact_ticket.first_responded_at.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.first_responded_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.first_responded_at.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "first_responded_at_date_hierarchy_have_first_responded_at_year"
+			        }
+			      ]
+			    },
+			    "fact_ticket_first_responded_at_date_hierarchy_has_fact_ticket_first_responded_at_quarter": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.first_responded_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.first_responded_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ticket.first_responded_at.quarter": {
+			          "Target": {
+			            "Entity": "fact_ticket.first_responded_at.quarter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.first_responded_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.first_responded_at.quarter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "first_responded_at_date_hierarchy_have_first_responded_at_quarter"
+			        }
+			      ]
+			    },
+			    "fact_ticket_first_responded_at_date_hierarchy_has_fact_ticket_first_responded_at_month": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.first_responded_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.first_responded_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ticket.first_responded_at.month": {
+			          "Target": {
+			            "Entity": "fact_ticket.first_responded_at.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.first_responded_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.first_responded_at.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "first_responded_at_date_hierarchy_have_first_responded_at_month"
+			        }
+			      ]
+			    },
+			    "fact_ticket_first_responded_at_date_hierarchy_has_fact_ticket_first_responded_at_day": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.first_responded_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.first_responded_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ticket.first_responded_at.day": {
+			          "Target": {
+			            "Entity": "fact_ticket.first_responded_at.day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.first_responded_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.first_responded_at.day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "first_responded_at_date_hierarchy_have_first_responded_at_day"
+			        }
+			      ]
+			    },
+			    "fact_ticket_ticket_closed_at_has_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.ticket_closed_at": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_closed_at"
+			          }
+			        },
+			        "fact_ticket.ticket_closed_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_closed_at.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.ticket_closed_at"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.ticket_closed_at.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ticket_closed_at_have_ticket_closed_at_date_hierarchy"
 			        }
 			      ]
 			    },

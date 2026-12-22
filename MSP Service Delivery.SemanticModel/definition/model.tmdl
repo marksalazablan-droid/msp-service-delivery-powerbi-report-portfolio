@@ -11,7 +11,7 @@ annotation __PBI_TimeIntelligenceEnabled = 1
 
 annotation PBI_ProTooling = ["DevMode"]
 
-annotation PBI_QueryOrder = ["Raw_Tickets_Extract","Fact_Tickets","Fact_TimeEntries","Dim_Clients","Dim_Technicians","Dim_Date","DAX Measure"]
+annotation PBI_QueryOrder = ["Raw_Tickets_Extract","Fact_Tickets","Fact_TimeEntries","Dim_Clients","Dim_Technicians","Dim_Date","DAX Measure","fnBusinessMins"]
 
 ref table Fact_Tickets
 ref table Fact_TimeEntries
