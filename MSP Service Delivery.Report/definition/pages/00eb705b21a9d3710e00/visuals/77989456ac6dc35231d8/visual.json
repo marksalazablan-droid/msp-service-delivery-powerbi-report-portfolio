@@ -39,6 +39,32 @@
       "general": [
         {
           "properties": {
+            "outlineColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 3,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "outlineWeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "2D"
+                }
+              }
+            },
+            "orientation": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
             "filter": {
               "filter": {
                 "Version": 2,
@@ -68,7 +94,7 @@
                             },
                             "Right": {
                               "Literal": {
-                                "Value": "datetime'2026-08-01T00:00:00'"
+                                "Value": "datetime'2026-09-01T00:00:00'"
                               }
                             }
                           }
@@ -88,7 +114,7 @@
                             },
                             "Right": {
                               "Literal": {
-                                "Value": "datetime'2026-09-01T00:00:00'"
+                                "Value": "datetime'2026-10-01T00:00:00'"
                               }
                             }
                           }
@@ -97,32 +123,6 @@
                     }
                   }
                 ]
-              }
-            },
-            "outlineColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 3,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "outlineWeight": {
-              "expr": {
-                "Literal": {
-                  "Value": "2D"
-                }
-              }
-            },
-            "orientation": {
-              "expr": {
-                "Literal": {
-                  "Value": "0D"
-                }
               }
             }
           }
