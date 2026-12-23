@@ -531,51 +531,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "c1ec1f24a7e1a0348854",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "DAX Measure"
-              }
-            },
-            "Property": "Open Tickets Count"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "2ff8dc287bc5cc06d40e",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Fact_Tickets"
-              }
-            },
-            "Property": "ticket_priority"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "304574cbb07ee874a5ee",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Fact_Tickets"
-              }
-            },
-            "Property": "ticket_status"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

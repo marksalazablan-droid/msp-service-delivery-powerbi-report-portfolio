@@ -76,13 +76,28 @@ table Dim_Date
 		annotation SummarizationSetBy = Automatic
 
 	column 'Day of Week'
-		dataType: int64
-		formatString: 0
+		dataType: dateTime
+		formatString: Short Date
 		lineageTag: aeb222b9-58d5-4bd9-bae5-8890455642aa
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: Day of Week
 
+		changedProperty = DataType
+
 		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Start of Week'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: e91bec5d-159a-4de6-97a0-8cdbf62eab7d
+		summarizeBy: none
+		sourceColumn: Start of Week
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
 
 	partition Dim_Date = m
 		mode: import
@@ -99,9 +114,10 @@ table Dim_Date
 				    #"Inserted Day" = Table.AddColumn(#"Inserted Quarter", "Day", each Date.Day([Date]), Int64.Type),
 				    #"Inserted Day Name" = Table.AddColumn(#"Inserted Day", "Day Name", each Date.DayOfWeekName([Date]), type text),
 				    #"Changed Type" = Table.TransformColumnTypes(#"Inserted Day Name",{{"Date", type date}}),
-				    #"Inserted Day of Week" = Table.AddColumn(#"Changed Type", "Day of Week", each Date.DayOfWeek([Date]), Int64.Type)
+				    #"Inserted Day of Week" = Table.AddColumn(#"Changed Type", "Day of Week", each Date.DayOfWeek([Date]), Int64.Type),
+				    #"Inserted Start of Week" = Table.AddColumn(#"Inserted Day of Week", "Start of Week", each Date.StartOfWeek([Date], Day.Monday), type date)
 				in
-				    #"Inserted Day of Week"
+				    #"Inserted Start of Week"
 
 	annotation PBI_NavigationStepName = Navigation
 

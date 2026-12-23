@@ -3531,12 +3531,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "technician": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
 			          "dim operator": {
 			            "Type": "Noun",
 			            "State": "Suggested",
@@ -3544,16 +3538,6 @@ cultureInfo en-US
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.5
-			          }
-			        },
-			        {
-			          "operator": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.491
 			          }
 			        },
 			        {
@@ -3594,46 +3578,6 @@ cultureInfo en-US
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.485
-			          }
-			        },
-			        {
-			          "specialist": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.476
-			          }
-			        },
-			        {
-			          "expert": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.476
-			          }
-			        },
-			        {
-			          "engineer": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.476
-			          }
-			        },
-			        {
-			          "mechanic": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.476
 			          }
 			        }
 			      ]
@@ -3772,6 +3716,16 @@ cultureInfo en-US
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "Technician": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -4847,16 +4801,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Opened Tickets": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "Opened by Type": {
 			            "State": "Suggested",
 			            "Source": {
@@ -4868,6 +4812,16 @@ cultureInfo en-US
 			        },
 			        {
 			          "Opened": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Opened Tickets": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -4993,7 +4947,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Closed Tickets": {
+			          "Closed": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -5003,7 +4957,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Closed": {
+			          "Closed Tickets": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -6719,7 +6673,8 @@ cultureInfo en-US
 			            "State": "Generated"
 			          }
 			        }
-			      ]
+			      ],
+			      "SemanticType": "Time"
 			    },
 			    "fact_ticket.response_business_min": {
 			      "Definition": {
@@ -7158,9 +7113,1065 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "DAX_measure.kill_rate_target": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DAX Measure",
+			          "ConceptualProperty": "Kill Rate Target"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kill rate target": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "target": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "rate target": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "kill rate focus": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "kill rate goal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "kill rate objective": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "rate focus": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "rate goal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "rate objective": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "focus": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "goal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "objective": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "DAX_measure.actual_hours": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DAX Measure",
+			          "ConceptualProperty": "Actual Hours"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "actual hours": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "real hour": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "existent hour": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "tangible hour": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "actual period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "actual eras": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "actual epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "actual age": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "DAX_measure.billable_hours": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DAX Measure",
+			          "ConceptualProperty": "Billable Hours"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "billable hours": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "billable period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "billable eras": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "billable epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "billable age": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "fact_time_entries.billing_status_v_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Fact_TimeEntries",
+			          "ConceptualProperty": "billing_status_v2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "billing status v 2": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "billing_status_v2": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "v 2": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "status v 2": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "status": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "billing category v 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "billing importance v 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "billing prestige v 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "billing prominence v 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "category v 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "importance v 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "prestige v 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "prominence v 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "billing condition v 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "billing class v 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "2": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_date.start_of_week": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Date",
+			          "ConceptualProperty": "Start of Week"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "start of week": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "start": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "twitch of week": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "jump of week": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "jerk of week": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "flinch of week": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "jolt of week": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "twitch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "jump": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "jerk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "flinch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "jolt": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "DAX_measure.billable_utilization_target": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DAX Measure",
+			          "ConceptualProperty": "Capacity Note"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "billable utilization target": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "target": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "utilization target": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "billable utilization focus": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "billable utilization goal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "billable utilization objective": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "utilization focus": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "utilization goal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "utilization objective": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "focus": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "goal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "objective": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "DAX_measure.capacity_hours_8hr_day": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DAX Measure",
+			          "ConceptualProperty": "Capacity Hours (8hr/day)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "capacity hours (8hr/day)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "capacity hours": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "capacity hours (8hr": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "capacity hours ( 8hr day )": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "day)": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "DAX_measure.billable_utilization_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DAX Measure",
+			          "ConceptualProperty": "Billable Capacity Utilization %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "billable utilization %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "billable utilization percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "billable utilization pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "DAX_measure.non_billable_hours": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DAX Measure",
+			          "ConceptualProperty": "Non Billable Hours"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "non billable hours": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "non billable period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "non billable eras": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "non billable epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "non billable age": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "fact_ticket_first_responded_at_date_hierarchy_has_fact_ticket_first_responded_at_year": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.first_responded_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.first_responded_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ticket.first_responded_at.year": {
+			          "Target": {
+			            "Entity": "fact_ticket.first_responded_at.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.first_responded_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.first_responded_at.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "first_responded_at_date_hierarchy_have_first_responded_at_year"
+			        }
+			      ]
+			    },
+			    "fact_ticket_first_responded_at_has_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.first_responded_at": {
+			          "Target": {
+			            "Entity": "fact_ticket.first_responded_at"
+			          }
+			        },
+			        "fact_ticket.first_responded_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.first_responded_at.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.first_responded_at"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.first_responded_at.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "first_responded_at_have_first_responded_at_date_hierarchy"
+			        }
+			      ]
+			    },
+			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_day": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.ticket_created_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ticket.ticket_created_at.day": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.ticket_created_at.day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_day"
+			        }
+			      ]
+			    },
+			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_month": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.ticket_created_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ticket.ticket_created_at.month": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.ticket_created_at.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_month"
+			        }
+			      ]
+			    },
+			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_quarter": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.ticket_created_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ticket.ticket_created_at.quarter": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.quarter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.ticket_created_at.quarter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_quarter"
+			        }
+			      ]
+			    },
+			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_year": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.ticket_created_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ticket.ticket_created_at.year": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.ticket_created_at.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_year"
+			        }
+			      ]
+			    },
+			    "fact_ticket_ticket_created_at_has_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Tickets"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ticket.ticket_created_at": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at"
+			          }
+			        },
+			        "fact_ticket.ticket_created_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ticket.ticket_created_at"
+			            },
+			            "Object": {
+			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ticket_created_at_have_ticket_created_at_date_hierarchy"
+			        }
+			      ]
+			    },
+			    "fact_time_entries_has_dim_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_TimeEntries"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_time_entries": {
+			          "Target": {
+			            "Entity": "fact_time_entries"
+			          }
+			        },
+			        "dim_date": {
+			          "Target": {
+			            "Entity": "dim_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_time_entries"
+			            },
+			            "Object": {
+			              "Role": "dim_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_time_entrieses_have_dim_dates"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_date"
+			            },
+			            "Object": {
+			              "Role": "fact_time_entries"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_dates_have_fact_time_entrieses"
+			        }
+			      ]
+			    },
 			    "fact_time_entries_has_dim_client": {
 			      "Binding": {
 			        "ConceptualEntity": "Fact_TimeEntries"
@@ -7407,6 +8418,389 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dim_clients_have_fact_tickets"
+			        }
+			      ]
+			    },
+			    "fact_time_entries_has_DAX_measure_non_billable_hours": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_TimeEntries"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_time_entries": {
+			          "Target": {
+			            "Entity": "fact_time_entries"
+			          }
+			        },
+			        "DAX_measure.non_billable_hours": {
+			          "Target": {
+			            "Entity": "DAX_measure.non_billable_hours"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_time_entries"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.non_billable_hours"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_time_entrieses_have_non_billable_hours"
+			        }
+			      ]
+			    },
+			    "fact_time_entries_has_DAX_measure_billable_utilization_": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_TimeEntries"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_time_entries": {
+			          "Target": {
+			            "Entity": "fact_time_entries"
+			          }
+			        },
+			        "DAX_measure.billable_utilization_": {
+			          "Target": {
+			            "Entity": "DAX_measure.billable_utilization_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_time_entries"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.billable_utilization_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_time_entrieses_have_billable_utilization_"
+			        }
+			      ]
+			    },
+			    "dim_date_has_DAX_measure_billable_utilization_": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_date": {
+			          "Target": {
+			            "Entity": "dim_date"
+			          }
+			        },
+			        "DAX_measure.billable_utilization_": {
+			          "Target": {
+			            "Entity": "DAX_measure.billable_utilization_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_date"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.billable_utilization_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_dates_have_billable_utilization_"
+			        }
+			      ]
+			    },
+			    "fact_time_entries_has_DAX_measure_capacity_hours_8hr_day": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_TimeEntries"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_time_entries": {
+			          "Target": {
+			            "Entity": "fact_time_entries"
+			          }
+			        },
+			        "DAX_measure.capacity_hours_8hr_day": {
+			          "Target": {
+			            "Entity": "DAX_measure.capacity_hours_8hr_day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_time_entries"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.capacity_hours_8hr_day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_time_entrieses_have_capacity_hours_8hr_day"
+			        }
+			      ]
+			    },
+			    "dim_date_has_DAX_measure_capacity_hours_8hr_day": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_date": {
+			          "Target": {
+			            "Entity": "dim_date"
+			          }
+			        },
+			        "DAX_measure.capacity_hours_8hr_day": {
+			          "Target": {
+			            "Entity": "DAX_measure.capacity_hours_8hr_day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_date"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.capacity_hours_8hr_day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_dates_have_capacity_hours_8hr_day"
+			        }
+			      ]
+			    },
+			    "DAX_measure_has_billable_utilization_target": {
+			      "Binding": {
+			        "ConceptualEntity": "DAX Measure"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "DAX_measure": {
+			          "Target": {
+			            "Entity": "DAX_measure"
+			          }
+			        },
+			        "DAX_measure.billable_utilization_target": {
+			          "Target": {
+			            "Entity": "DAX_measure.billable_utilization_target"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "DAX_measure"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.billable_utilization_target"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "DAX_measures_have_billable_utilization_target"
+			        }
+			      ]
+			    },
+			    "dim_date_has_start_of_week": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_date": {
+			          "Target": {
+			            "Entity": "dim_date"
+			          }
+			        },
+			        "dim_date.start_of_week": {
+			          "Target": {
+			            "Entity": "dim_date.start_of_week"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_date"
+			            },
+			            "Object": {
+			              "Role": "dim_date.start_of_week"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_dates_have_start_of_week"
+			        }
+			      ]
+			    },
+			    "fact_time_entries_has_billing_status_v_2": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_TimeEntries"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_time_entries": {
+			          "Target": {
+			            "Entity": "fact_time_entries"
+			          }
+			        },
+			        "fact_time_entries.billing_status_v_2": {
+			          "Target": {
+			            "Entity": "fact_time_entries.billing_status_v_2"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_time_entries"
+			            },
+			            "Object": {
+			              "Role": "fact_time_entries.billing_status_v_2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_time_entrieses_have_billing_status_v_2"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "fact_time_entries"
+			            },
+			            "Prepositions": [
+			              {
+			                "v": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "fact_time_entries.billing_status_v_2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_time_entrieses_are_v_billing_status_v_2"
+			        }
+			      ]
+			    },
+			    "fact_time_entries_has_DAX_measure_billable_hours": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_TimeEntries"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_time_entries": {
+			          "Target": {
+			            "Entity": "fact_time_entries"
+			          }
+			        },
+			        "DAX_measure.billable_hours": {
+			          "Target": {
+			            "Entity": "DAX_measure.billable_hours"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_time_entries"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.billable_hours"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_time_entrieses_have_billable_hours"
+			        }
+			      ]
+			    },
+			    "fact_time_entries_has_DAX_measure_actual_hours": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_TimeEntries"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_time_entries": {
+			          "Target": {
+			            "Entity": "fact_time_entries"
+			          }
+			        },
+			        "DAX_measure.actual_hours": {
+			          "Target": {
+			            "Entity": "DAX_measure.actual_hours"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_time_entries"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.actual_hours"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_time_entrieses_have_actual_hours"
+			        }
+			      ]
+			    },
+			    "DAX_measure_has_kill_rate_target": {
+			      "Binding": {
+			        "ConceptualEntity": "DAX Measure"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "DAX_measure": {
+			          "Target": {
+			            "Entity": "DAX_measure"
+			          }
+			        },
+			        "DAX_measure.kill_rate_target": {
+			          "Target": {
+			            "Entity": "DAX_measure.kill_rate_target"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "DAX_measure"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.kill_rate_target"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "DAX_measures_have_kill_rate_target"
 			        }
 			      ]
 			    },
@@ -9648,283 +11042,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.9,
 			          "ID": "fact_tickets_are_created_on_ticket_created_at"
-			        }
-			      ]
-			    },
-			    "fact_time_entries_has_dim_date": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_TimeEntries"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_time_entries": {
-			          "Target": {
-			            "Entity": "fact_time_entries"
-			          }
-			        },
-			        "dim_date": {
-			          "Target": {
-			            "Entity": "dim_date"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_time_entries"
-			            },
-			            "Object": {
-			              "Role": "dim_date"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_time_entrieses_have_dim_dates"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_date"
-			            },
-			            "Object": {
-			              "Role": "fact_time_entries"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_dates_have_fact_time_entrieses"
-			        }
-			      ]
-			    },
-			    "fact_ticket_ticket_created_at_has_date_hierarchy": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.ticket_created_at": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at"
-			          }
-			        },
-			        "fact_ticket.ticket_created_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.ticket_created_at"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ticket_created_at_have_ticket_created_at_date_hierarchy"
-			        }
-			      ]
-			    },
-			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_year": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.ticket_created_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ticket.ticket_created_at.year": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.year"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.ticket_created_at.year"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_year"
-			        }
-			      ]
-			    },
-			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_quarter": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.ticket_created_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ticket.ticket_created_at.quarter": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.quarter"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.ticket_created_at.quarter"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_quarter"
-			        }
-			      ]
-			    },
-			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_month": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.ticket_created_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ticket.ticket_created_at.month": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.month"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.ticket_created_at.month"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_month"
-			        }
-			      ]
-			    },
-			    "fact_ticket_ticket_created_at_date_hierarchy_has_fact_ticket_ticket_created_at_day": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.ticket_created_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ticket.ticket_created_at.day": {
-			          "Target": {
-			            "Entity": "fact_ticket.ticket_created_at.day"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.ticket_created_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.ticket_created_at.day"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ticket_created_at_date_hierarchy_have_ticket_created_at_day"
-			        }
-			      ]
-			    },
-			    "fact_ticket_first_responded_at_has_date_hierarchy": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.first_responded_at": {
-			          "Target": {
-			            "Entity": "fact_ticket.first_responded_at"
-			          }
-			        },
-			        "fact_ticket.first_responded_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.first_responded_at.date_hierarchy"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.first_responded_at"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.first_responded_at.date_hierarchy"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "first_responded_at_have_first_responded_at_date_hierarchy"
-			        }
-			      ]
-			    },
-			    "fact_ticket_first_responded_at_date_hierarchy_has_fact_ticket_first_responded_at_year": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Tickets"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ticket.first_responded_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ticket.first_responded_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ticket.first_responded_at.year": {
-			          "Target": {
-			            "Entity": "fact_ticket.first_responded_at.year"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ticket.first_responded_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ticket.first_responded_at.year"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "first_responded_at_date_hierarchy_have_first_responded_at_year"
 			        }
 			      ]
 			    },

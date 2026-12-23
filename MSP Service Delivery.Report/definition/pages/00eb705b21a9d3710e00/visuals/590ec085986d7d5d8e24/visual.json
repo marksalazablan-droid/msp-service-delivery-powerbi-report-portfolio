@@ -4,10 +4,10 @@
   "position": {
     "x": 27.175018797823874,
     "y": 760.90052633906851,
-    "z": 7001,
+    "z": 8000,
     "height": 273.56185589809365,
     "width": 460.16365164315096,
-    "tabOrder": 7001
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "donutChart",
@@ -137,7 +137,7 @@
             "labelStyle": {
               "expr": {
                 "Literal": {
-                  "Value": "'Category, data value, percent of total'"
+                  "Value": "'Category, percent of total'"
                 }
               }
             },
@@ -356,37 +356,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "c748252b007866099603",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "DAX Measure"
-              }
-            },
-            "Property": "Total Created Tickets"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "1303b59cb1b242a51ae4",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Fact_Tickets"
-              }
-            },
-            "Property": "ticket_type"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

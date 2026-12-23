@@ -4,10 +4,10 @@
   "position": {
     "x": 1646.8061391481267,
     "y": 21.7400150382591,
-    "z": 1,
+    "z": 1000,
     "height": 88.771728072891321,
     "width": 246.38683710026979,
-    "tabOrder": 1
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "slicer",
@@ -20,16 +20,16 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Fact_Tickets"
+                      "Entity": "Fact_TimeEntries"
                     }
                   },
-                  "Property": "service_board"
+                  "Property": "work_type"
                 }
               },
-              "queryRef": "Fact_Tickets.service_board",
-              "nativeQueryRef": "Board",
+              "queryRef": "Fact_TimeEntries.work_type",
+              "nativeQueryRef": "Work Type",
               "active": true,
-              "displayName": "Board"
+              "displayName": "Work Type"
             }
           ]
         }
@@ -74,7 +74,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Board'"
+                  "Value": "'Work Type'"
                 }
               }
             },

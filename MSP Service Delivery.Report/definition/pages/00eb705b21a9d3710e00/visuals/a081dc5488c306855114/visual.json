@@ -758,23 +758,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "ae8664813743a32748cc",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "DAX Measure"
-              }
-            },
-            "Property": "Total Created Tickets"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

@@ -70,6 +70,14 @@ table Fact_TimeEntries
 
 		annotation SummarizationSetBy = Automatic
 
+	column billing_status_v2
+		dataType: string
+		lineageTag: 6b07d2a3-2a16-4848-b01a-43800c46b1d5
+		summarizeBy: none
+		sourceColumn: billing_status_v2
+
+		annotation SummarizationSetBy = Automatic
+
 	partition Fact_TimeEntries = m
 		mode: import
 		source =
@@ -78,9 +86,10 @@ table Fact_TimeEntries
 				    #"Removed Duplicates" = Table.Distinct(Source, {"time_entry_id"}),
 				    #"Removed Columns" = Table.RemoveColumns(#"Removed Duplicates",{"ticket_summary", "ticket_status", "ticket_priority", "ticket_source", "service_board", "ticket_type", "ticket_subtype", "ticket_created_at", "first_responded_at", "ticket_closed_at", "ticket_owner_id", "client_name", "client_industry", "client_tier", "agreement_type", "sla_response_target_hrs", "sla_resolution_target_hrs"}),
 				    #"Replaced Value" = Table.ReplaceValue(#"Removed Columns","Covered / Non-Billable","Non-Billable",Replacer.ReplaceText,{"billing_status"}),
-				    #"Removed Columns1" = Table.RemoveColumns(#"Replaced Value",{"tech_name", "tech_role", "tech_team", "tech_weekly_capacity_hrs", "tech_hourly_cost", "tech_billable_rate"})
+				    #"Removed Columns1" = Table.RemoveColumns(#"Replaced Value",{"tech_name", "tech_role", "tech_team", "tech_weekly_capacity_hrs", "tech_hourly_cost", "tech_billable_rate"}),
+				    #"Added Conditional Column" = Table.AddColumn(#"Removed Columns1", "billing_status_v2", each if [billing_status] <> "Billable" then "Non-Billable" else "Billable")
 				in
-				    #"Removed Columns1"
+				    #"Added Conditional Column"
 
 	annotation PBI_NavigationStepName = Navigation
 

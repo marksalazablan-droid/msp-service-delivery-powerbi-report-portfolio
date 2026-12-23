@@ -1,11 +1,11 @@
 table 'DAX Measure'
 	lineageTag: b39727d3-7f08-4973-bef4-395f828502a9
 
-	measure 'Total Created Tickets' = COUNTROWS(Fact_Tickets) + 0
+	measure 'Total Created Tickets' = COUNTROWS(Fact_Tickets)
 		formatString: 0
 		lineageTag: 988d7a70-6c6a-476e-a020-85f6a4126091
 
-	measure 'Total Closed Tickets' = CALCULATE(COUNTROWS(Fact_Tickets), USERELATIONSHIP(Dim_Date[Date],Fact_Tickets[closed_date])) + 0
+	measure 'Total Closed Tickets' = CALCULATE(COUNTROWS(Fact_Tickets), NOT ISBLANK(Fact_Tickets[closed_date]), USERELATIONSHIP(Dim_Date[Date],Fact_Tickets[closed_date]))
 		formatString: 0
 		lineageTag: be0ac64b-01d4-44e8-9950-c3360eda042a
 
@@ -18,14 +18,12 @@ table 'DAX Measure'
 		lineageTag: e0512625-d7c1-4051-b5c4-d80a55e6fd79
 
 	measure 'Avg Response Hrs' = DIVIDE(CALCULATE(AVERAGE(Fact_Tickets[response_business_mins]), USERELATIONSHIP(Dim_Date[Date], Fact_Tickets[first_responded_date])), 60)
+		formatString: 0.00
 		lineageTag: a7d49c41-2643-4902-a8e8-97b0afea5eb7
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
-
 	measure 'Avg Resolution Hrs' = DIVIDE(CALCULATE(AVERAGE(Fact_Tickets[closed_business_mins]), USERELATIONSHIP(Dim_Date[Date], Fact_Tickets[closed_date])), 60)
+		formatString: 0.00
 		lineageTag: 50c48640-cd8f-4610-8f1e-4fb8f9b8f3f0
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	measure 'Response SLA %' =
 			
@@ -42,6 +40,87 @@ table 'DAX Measure'
 	measure 'Kill Rate Target' = "≥ 90%"
 		lineageTag: ac760fef-6367-4fc2-836e-003858bf5848
 
+	measure 'Actual Hours' = SUM(Fact_TimeEntries[hours_logged])
+		formatString: 0.00
+		lineageTag: 9b7515c9-8f43-407b-b333-0ce8100b2192
+
+	measure 'Billable Hours' = CALCULATE(SUM(Fact_TimeEntries[hours_logged]), Fact_TimeEntries[billing_status] = "Billable")
+		formatString: 0.00
+		lineageTag: d72ce340-8937-4f01-822d-ad1ff370561c
+
+	measure 'Capacity Note' = "Based on 8 working hours/day"
+		lineageTag: 5550f523-2ad7-4b30-8f5e-c634c25756ae
+
+	measure 'Capacity Hours (8hr/day)' = ```
+			
+			VAR WeekDays = 
+			    CALCULATE(COUNTROWS(Dim_Date),
+			    KEEPFILTERS(WEEKDAY(Dim_Date[Date], 2) <= 5 ))
+			VAR TechCount = 
+			    DISTINCTCOUNT(Fact_TimeEntries[tech_id])
+			RETURN
+			    WeekDays * TechCount * 8
+			```
+		formatString: 0
+		lineageTag: 89e0675b-7cb8-4eb2-b988-c86053c7657d
+
+	measure 'Billable Capacity Utilization %' = DIVIDE([Billable Hours],[Capacity Hours (8hr/day)])
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 4b7ecca3-4ab8-4d17-9b69-f0ecc1c17ff3
+
+	measure 'Non Billable Hours' = CALCULATE([Actual Hours], Fact_TimeEntries[billing_status_v2] = "Non-Billable") + 0
+		formatString: 0.00
+		lineageTag: 24cd2035-2da1-4a83-bd26-7311eedc4340
+
+	measure 'Labor Cost' = SUMX(Fact_TimeEntries, Fact_TimeEntries[hours_logged] * RELATED(Dim_Technicians[tech_hourly_cost]))
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 07d48190-194e-4fac-ba38-9ae1fe9cf165
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'Billable Revenue' = ```
+			
+			CALCULATE(
+			    SUMX(Fact_TimeEntries, 
+			         Fact_TimeEntries[hours_logged] * 
+			         RELATED(Dim_Technicians[tech_billable_rate])
+			        ), 
+			    Fact_TimeEntries[billing_status_v2] = "Billable")
+			```
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: b6918b85-910a-4540-84ac-8f1b371c6802
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'Gross Margin %' = ```
+			
+			    DIVIDE(
+			        [Billable Revenue] - [Labor Cost], 
+			        [Billable Revenue]
+			    )
+			```
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: c6c0036c-59a0-40d5-93cd-b8e51b699aa4
+
+	measure 'Effective Hourly Rate' = ```
+			
+			    DIVIDE(
+			        [Billable Revenue],
+			        [Actual Hours],
+			        0
+			    )
+			```
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 0cd88c4c-3a4f-4e78-b8c6-986aef3308a5
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'Gross Profit' = [Billable Revenue] - [Labor Cost]
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 13f97246-e788-486b-9b50-f04dc3fdb832
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
 	partition 'DAX Measure' = m
 		mode: import
 		source =
@@ -51,8 +130,6 @@ table 'DAX Measure'
 				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
 				in
 				    #"Removed Columns"
-
-	changedProperty = Name
 
 	annotation PBI_ResultType = Table
 
