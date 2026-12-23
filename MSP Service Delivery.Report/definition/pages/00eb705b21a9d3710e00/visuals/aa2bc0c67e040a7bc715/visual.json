@@ -659,23 +659,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "f308208421e34e249704",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "DAX Measure"
-              }
-            },
-            "Property": "Total Closed Tickets"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

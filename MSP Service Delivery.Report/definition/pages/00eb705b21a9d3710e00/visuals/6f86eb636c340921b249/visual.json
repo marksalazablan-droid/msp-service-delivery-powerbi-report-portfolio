@@ -1201,20 +1201,6 @@
         },
         "type": "Advanced",
         "howCreated": "User"
-      },
-      {
-        "name": "252b07e788b00dd4427b",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "DAX Measure"
-              }
-            },
-            "Property": "Ticket Kill Rate"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

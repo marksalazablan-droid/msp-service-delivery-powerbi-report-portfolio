@@ -590,20 +590,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "61fafc4c1b53313d242a",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Dim_Clients"
-              }
-            },
-            "Property": "client_name"
-          }
-        },
-        "type": "Categorical"
       }
     ],
     "filterSortOrder": "Custom"

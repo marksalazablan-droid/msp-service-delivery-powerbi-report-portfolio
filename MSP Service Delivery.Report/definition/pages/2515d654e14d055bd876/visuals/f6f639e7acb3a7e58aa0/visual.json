@@ -4,10 +4,10 @@
   "position": {
     "x": 1356.9392719713387,
     "y": 21.7400150382591,
-    "z": 2,
+    "z": 2000,
     "height": 88.771728072891321,
     "width": 251.82184085983457,
-    "tabOrder": 2
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "slicer",
@@ -20,16 +20,16 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Clients"
+                      "Entity": "Dim_Technicians"
                     }
                   },
-                  "Property": "client_name"
+                  "Property": "tech_name"
                 }
               },
-              "queryRef": "Dim_Clients.client_name",
-              "nativeQueryRef": "Client",
+              "queryRef": "Dim_Technicians.tech_name",
+              "nativeQueryRef": "Technician",
               "active": true,
-              "displayName": "Client"
+              "displayName": "Technician"
             }
           ]
         }
@@ -43,7 +43,7 @@
         "levels": [
           {
             "queryRefs": [
-              "Dim_Clients.client_name"
+              "Dim_Technicians.tech_name"
             ],
             "isCollapsed": true,
             "isPinned": true
@@ -91,7 +91,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Client'"
+                  "Value": "'Technician'"
                 }
               }
             },
