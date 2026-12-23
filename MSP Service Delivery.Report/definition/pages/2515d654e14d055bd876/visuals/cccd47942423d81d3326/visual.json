@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "cccd47942423d81d3326",
   "position": {
-    "x": 398.65724921752116,
+    "x": 773.01025163094141,
     "y": 149.08054852882441,
     "z": 6000,
     "height": 206.29092074538713,
@@ -23,11 +23,12 @@
                       "Entity": "DAX Measure"
                     }
                   },
-                  "Property": "Billable Hours"
+                  "Property": "Gross Profit"
                 }
               },
-              "queryRef": "DAX Measure.Billable Hours",
-              "nativeQueryRef": "Billable Hours"
+              "queryRef": "DAX Measure.Gross Profit",
+              "nativeQueryRef": "Gross Profit",
+              "format": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
             }
           ]
         }
@@ -371,7 +372,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "50D"
+                  "Value": "40D"
                 }
               }
             },

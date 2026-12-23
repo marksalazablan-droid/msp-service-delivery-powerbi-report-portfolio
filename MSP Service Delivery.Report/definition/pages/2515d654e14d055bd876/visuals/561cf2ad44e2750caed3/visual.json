@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "561cf2ad44e2750caed3",
   "position": {
-    "x": 26.144747403222219,
-    "y": 148.57415810843085,
+    "x": 406.40782802319558,
+    "y": 149.08054852882441,
     "z": 5000,
     "height": 206.29092074538713,
     "width": 333.81621720617187,
@@ -23,11 +23,12 @@
                       "Entity": "DAX Measure"
                     }
                   },
-                  "Property": "Actual Hours"
+                  "Property": "Billable Revenue"
                 }
               },
-              "queryRef": "DAX Measure.Actual Hours",
-              "nativeQueryRef": "Actual Hours"
+              "queryRef": "DAX Measure.Billable Revenue",
+              "nativeQueryRef": "Billable Revenue",
+              "format": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
             }
           ]
         }
@@ -371,7 +372,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "50D"
+                  "Value": "40D"
                 }
               }
             },

@@ -137,7 +137,7 @@
             "labelStyle": {
               "expr": {
                 "Literal": {
-                  "Value": "'Category, data value, percent of total'"
+                  "Value": "'Category, percent of total'"
                 }
               }
             },

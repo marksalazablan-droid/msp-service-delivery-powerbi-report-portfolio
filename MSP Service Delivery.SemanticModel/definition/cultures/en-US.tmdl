@@ -7647,7 +7647,7 @@ cultureInfo en-US
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "DAX Measure",
-			          "ConceptualProperty": "Billable Utilization Target"
+			          "ConceptualProperty": "Capacity Note"
 			        }
 			      },
 			      "State": "Generated",
@@ -7805,7 +7805,7 @@ cultureInfo en-US
 			      "Definition": {
 			        "Binding": {
 			          "ConceptualEntity": "DAX Measure",
-			          "ConceptualProperty": "Billable Utilization %"
+			          "ConceptualProperty": "Billable Capacity Utilization %"
 			        }
 			      },
 			      "State": "Generated",
@@ -7833,6 +7833,62 @@ cultureInfo en-US
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "DAX_measure.non_billable_hours": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DAX Measure",
+			          "ConceptualProperty": "Non Billable Hours"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "non billable hours": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "non billable period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "non billable eras": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "non billable epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "non billable age": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
 			          }
 			        }
 			      ]
@@ -8362,6 +8418,39 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dim_clients_have_fact_tickets"
+			        }
+			      ]
+			    },
+			    "fact_time_entries_has_DAX_measure_non_billable_hours": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_TimeEntries"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_time_entries": {
+			          "Target": {
+			            "Entity": "fact_time_entries"
+			          }
+			        },
+			        "DAX_measure.non_billable_hours": {
+			          "Target": {
+			            "Entity": "DAX_measure.non_billable_hours"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_time_entries"
+			            },
+			            "Object": {
+			              "Role": "DAX_measure.non_billable_hours"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_time_entrieses_have_non_billable_hours"
 			        }
 			      ]
 			    },

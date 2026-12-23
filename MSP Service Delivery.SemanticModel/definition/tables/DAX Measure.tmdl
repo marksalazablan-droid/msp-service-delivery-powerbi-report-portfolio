@@ -48,7 +48,7 @@ table 'DAX Measure'
 		formatString: 0.00
 		lineageTag: d72ce340-8937-4f01-822d-ad1ff370561c
 
-	measure 'Billable Utilization Target' = "≥ 85%"
+	measure 'Capacity Note' = "Based on 8 working hours/day"
 		lineageTag: 5550f523-2ad7-4b30-8f5e-c634c25756ae
 
 	measure 'Capacity Hours (8hr/day)' = ```
@@ -64,13 +64,62 @@ table 'DAX Measure'
 		formatString: 0
 		lineageTag: 89e0675b-7cb8-4eb2-b988-c86053c7657d
 
-	measure 'Billable Utilization %' = DIVIDE([Billable Hours],[Capacity Hours (8hr/day)])
+	measure 'Billable Capacity Utilization %' = DIVIDE([Billable Hours],[Capacity Hours (8hr/day)])
 		formatString: 0.0%;-0.0%;0.0%
 		lineageTag: 4b7ecca3-4ab8-4d17-9b69-f0ecc1c17ff3
 
-	measure 'Non Billable Hours' = CALCULATE([Actual Hours], Fact_TimeEntries[billing_status_v2] = "Non-Billable")
+	measure 'Non Billable Hours' = CALCULATE([Actual Hours], Fact_TimeEntries[billing_status_v2] = "Non-Billable") + 0
 		formatString: 0.00
 		lineageTag: 24cd2035-2da1-4a83-bd26-7311eedc4340
+
+	measure 'Labor Cost' = SUMX(Fact_TimeEntries, Fact_TimeEntries[hours_logged] * RELATED(Dim_Technicians[tech_hourly_cost]))
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 07d48190-194e-4fac-ba38-9ae1fe9cf165
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'Billable Revenue' = ```
+			
+			CALCULATE(
+			    SUMX(Fact_TimeEntries, 
+			         Fact_TimeEntries[hours_logged] * 
+			         RELATED(Dim_Technicians[tech_billable_rate])
+			        ), 
+			    Fact_TimeEntries[billing_status_v2] = "Billable")
+			```
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: b6918b85-910a-4540-84ac-8f1b371c6802
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'Gross Margin %' = ```
+			
+			    DIVIDE(
+			        [Billable Revenue] - [Labor Cost], 
+			        [Billable Revenue]
+			    )
+			```
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: c6c0036c-59a0-40d5-93cd-b8e51b699aa4
+
+	measure 'Effective Hourly Rate' = ```
+			
+			    DIVIDE(
+			        [Billable Revenue],
+			        [Actual Hours],
+			        0
+			    )
+			```
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 0cd88c4c-3a4f-4e78-b8c6-986aef3308a5
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'Gross Profit' = [Billable Revenue] - [Labor Cost]
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 13f97246-e788-486b-9b50-f04dc3fdb832
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
 
 	partition 'DAX Measure' = m
 		mode: import

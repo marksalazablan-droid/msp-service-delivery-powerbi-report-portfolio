@@ -78,11 +78,11 @@
                       "Entity": "DAX Measure"
                     }
                   },
-                  "Property": "Billable Utilization %"
+                  "Property": "Billable Capacity Utilization %"
                 }
               },
               "queryRef": "DAX Measure.Billable Utilization %",
-              "nativeQueryRef": "Billable Utilization %"
+              "nativeQueryRef": "Billable Capacity Utilization %"
             }
           ]
         }

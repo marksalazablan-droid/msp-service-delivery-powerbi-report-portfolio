@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "f7ac49fcd20059acc597",
   "position": {
-    "x": 771.16975103182017,
+    "x": 25.767008387698045,
     "y": 149.08054852882441,
     "z": 7000,
-    "height": 205.83259351077908,
-    "width": 376.67364612472568,
+    "height": 206.13606710158436,
+    "width": 347.8546132339236,
     "tabOrder": 7000
   },
   "visual": {
@@ -23,11 +23,11 @@
                       "Entity": "DAX Measure"
                     }
                   },
-                  "Property": "Billable Utilization %"
+                  "Property": "Billable Capacity Utilization %"
                 }
               },
               "queryRef": "DAX Measure.Billable Utilization %",
-              "nativeQueryRef": "Billable Utilization %"
+              "nativeQueryRef": "Billable Capacity Utilization %"
             }
           ]
         }
@@ -251,6 +251,13 @@
                   "Value": "0D"
                 }
               }
+            },
+            "style": {
+              "expr": {
+                "Literal": {
+                  "Value": "'sentence'"
+                }
+              }
             }
           },
           "selector": {
@@ -404,7 +411,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "47D"
+                  "Value": "40D"
                 }
               }
             },
@@ -427,7 +434,7 @@
                                           "Entity": "DAX Measure"
                                         }
                                       },
-                                      "Property": "Billable Utilization %"
+                                      "Property": "Billable Capacity Utilization %"
                                     }
                                   },
                                   "Right": {
@@ -447,7 +454,7 @@
                                           "Entity": "DAX Measure"
                                         }
                                       },
-                                      "Property": "Billable Utilization %"
+                                      "Property": "Billable Capacity Utilization %"
                                     }
                                   },
                                   "Right": {
@@ -478,7 +485,7 @@
                                           "Entity": "DAX Measure"
                                         }
                                       },
-                                      "Property": "Billable Utilization %"
+                                      "Property": "Billable Capacity Utilization %"
                                     }
                                   },
                                   "Right": {
@@ -498,7 +505,7 @@
                                           "Entity": "DAX Measure"
                                         }
                                       },
-                                      "Property": "Billable Utilization %"
+                                      "Property": "Billable Capacity Utilization %"
                                     }
                                   },
                                   "Right": {
@@ -529,7 +536,7 @@
                                           "Entity": "DAX Measure"
                                         }
                                       },
-                                      "Property": "Billable Utilization %"
+                                      "Property": "Billable Capacity Utilization %"
                                     }
                                   },
                                   "Right": {
@@ -549,7 +556,7 @@
                                           "Entity": "DAX Measure"
                                         }
                                       },
-                                      "Property": "Billable Utilization %"
+                                      "Property": "Billable Capacity Utilization %"
                                     }
                                   },
                                   "Right": {
@@ -639,7 +646,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "22D"
+                  "Value": "17D"
                 }
               }
             },
@@ -662,7 +669,7 @@
             "verticalSpacing": {
               "expr": {
                 "Literal": {
-                  "Value": "7L"
+                  "Value": "0L"
                 }
               }
             }
@@ -692,14 +699,14 @@
             "paddingTop": {
               "expr": {
                 "Literal": {
-                  "Value": "10L"
+                  "Value": "12L"
                 }
               }
             },
             "paddingBottom": {
               "expr": {
                 "Literal": {
-                  "Value": "5L"
+                  "Value": "0L"
                 }
               }
             },
@@ -781,6 +788,21 @@
           }
         },
         {
+          "properties": {},
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 0
+                }
+              }
+            ],
+            "metadata": "DAX Measure.Billable Utilization %",
+            "id": "field-308a93de-9a6b-f491-3eb0-4430fea52280",
+            "order": 0
+          }
+        },
+        {
           "properties": {
             "value": {
               "expr": {
@@ -790,7 +812,7 @@
                       "Entity": "DAX Measure"
                     }
                   },
-                  "Property": "Billable Utilization Target"
+                  "Property": "Capacity Note"
                 }
               }
             }
@@ -804,7 +826,7 @@
               }
             ],
             "metadata": "DAX Measure.Billable Utilization %",
-            "id": "field-308a93de-9a6b-f491-3eb0-4430fea52280",
+            "id": "field-aa4d4873-b962-005d-35f0-739a29bb03ac",
             "order": 0
           }
         }
@@ -872,6 +894,46 @@
             "metadata": "DAX Measure.Billable Utilization %",
             "id": "field-308a93de-9a6b-f491-3eb0-4430fea52280"
           }
+        },
+        {
+          "properties": {
+            "titleFontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'"
+                }
+              }
+            },
+            "titleFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0.2
+                    }
+                  }
+                }
+              }
+            },
+            "titleItalic": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "DAX Measure.Billable Utilization %"
+          }
         }
       ],
       "referenceLabelValue": [
@@ -892,6 +954,53 @@
           "selector": {
             "metadata": "DAX Measure.Billable Utilization %",
             "id": "field-308a93de-9a6b-f491-3eb0-4430fea52280"
+          }
+        },
+        {
+          "properties": {
+            "valueFontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'''Segoe UI'', wf_segoe-ui_normal, helvetica, arial, sans-serif'"
+                }
+              }
+            },
+            "valueItalic": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "valueFontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": -0.6
+                    }
+                  }
+                }
+              }
+            },
+            "valueBold": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "valueUnderline": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "DAX Measure.Billable Utilization %"
           }
         }
       ]
@@ -1076,5 +1185,23 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "c27df619307ad7a86b0a",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "DAX Measure"
+              }
+            },
+            "Property": "Billable Capacity Utilization %"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

@@ -20,45 +20,45 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Technicians"
+                      "Entity": "Dim_Clients"
                     }
                   },
-                  "Property": "tech_name"
+                  "Property": "client_name"
                 }
               },
-              "queryRef": "Dim_Technicians.tech_name",
-              "nativeQueryRef": "Technician",
-              "displayName": "Technician"
+              "queryRef": "Dim_Clients.client_name",
+              "nativeQueryRef": "Client",
+              "displayName": "Client"
             },
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Technicians"
+                      "Entity": "Dim_Clients"
                     }
                   },
-                  "Property": "tech_team"
+                  "Property": "agreement_type"
                 }
               },
-              "queryRef": "Dim_Technicians.tech_team",
-              "nativeQueryRef": "Team",
-              "displayName": "Team"
+              "queryRef": "Dim_Clients.agreement_type",
+              "nativeQueryRef": "Agreement Type",
+              "displayName": "Agreement Type"
             },
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Dim_Technicians"
+                      "Entity": "Dim_Clients"
                     }
                   },
-                  "Property": "tech_role"
+                  "Property": "client_tier"
                 }
               },
-              "queryRef": "Dim_Technicians.tech_role",
-              "nativeQueryRef": "Role",
-              "displayName": "Role"
+              "queryRef": "Dim_Clients.client_tier",
+              "nativeQueryRef": "Tier",
+              "displayName": "Tier"
             },
             {
               "field": {
@@ -101,9 +101,54 @@
               },
               "queryRef": "DAX Measure.Non Billable Hours",
               "nativeQueryRef": "Non Billable Hours"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DAX Measure"
+                    }
+                  },
+                  "Property": "Billable Revenue"
+                }
+              },
+              "queryRef": "DAX Measure.Billable Revenue",
+              "nativeQueryRef": "Billable Revenue"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DAX Measure"
+                    }
+                  },
+                  "Property": "Labor Cost"
+                }
+              },
+              "queryRef": "DAX Measure.Labor Cost",
+              "nativeQueryRef": "Labor Cost"
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Dim_Clients"
+                  }
+                },
+                "Property": "client_name"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
       }
     },
     "objects": {
@@ -403,6 +448,48 @@
           },
           "selector": {
             "metadata": "DAX Measure.Non Billable Hours"
+          }
+        },
+        {
+          "properties": {
+            "styleTotal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "DAX Measure.Labor Cost"
+          }
+        },
+        {
+          "properties": {
+            "styleTotal": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "DAX Measure.Billable Revenue"
           }
         }
       ]
