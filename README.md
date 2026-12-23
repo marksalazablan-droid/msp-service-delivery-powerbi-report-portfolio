@@ -51,7 +51,10 @@ An executive two-page Power BI report (`.pbip`) designed for an MSP Service Deli
 
 ### Page 1 — Ticket Overview
 <img width="1908" height="942" alt="image" src="https://github.com/user-attachments/assets/e2707c83-cb29-46bc-9d9d-2a692e05ff37" />
+
 ### Page 2 — Time Utilization
 <img width="1919" height="943" alt="image" src="https://github.com/user-attachments/assets/0066bc00-f1b5-487c-9acd-974538afe6e1" />
+
 ### Data Model (Galaxy/Constellation schema)
 <img width="808" height="674" alt="image" src="https://github.com/user-attachments/assets/1b8652a7-5847-43ef-9009-14810556aeca" />
+
